@@ -1,3 +1,3 @@
 Welcome to the Collection of VB Profiles wiki!
 
-Info will prob come here too after a while.
+For common problems please read FAQ before posting an issue
