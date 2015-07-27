@@ -1,4 +1,5 @@
 [Home](https://github.com/LoctusBin/Collection-of-Profiles)  
+[FAQ](https://github.com/LoctusBin/Collection-of-Profiles/wiki/FAQ)  
 [Combat Profile](https://github.com/LoctusBin/Collection-of-Profiles/tree/master/Combat-Profiles)  
 [Goto Profile](https://github.com/LoctusBin/Collection-of-Profiles/tree/master/Goto-Profiles)  
 [Custom Profile](https://github.com/LoctusBin/Collection-of-Profiles/tree/master/Custom-Profiles)  
