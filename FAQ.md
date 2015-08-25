@@ -14,6 +14,7 @@ These will link you to where some info is about the problem.
 - Can the bot switch the action bars around (SHIFT+(1-6))? If not, you'll have problems
 - Is the spell on a single key, so no combination with CTRL, Shift or ALT is required? 
 - Is the key that is to be pushed a normal letter or number? Only A-Z and 0-9 work reliably, special characters like - or = *do not*
+- Remember to turn off actionbar-addon if you have this problem
 
 #### My character dos not buff?
 - Remember to turn off self targeting in the interface menu on wow.
